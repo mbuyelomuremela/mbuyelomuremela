@@ -1,6 +1,6 @@
 # Hi, I'm Mbuyelo Muremela 👋
 
-### Informatics Graduate | BSc Honours in Computing Student | Backend & Full-Stack Developer | Data Analytics
+### Informatics Graduate | BSc Honours in Computing Student | Junior Backend Developer (NodeJs/ExpressJs | FastAPI) | Junior Frontend Developer (React)| Junior Full-Stack Developer | Junior Data Analyst
 
 I'm an Informatics graduate currently completing a **BSc Honours in Computing at the University of South Africa (UNISA)**.
 
